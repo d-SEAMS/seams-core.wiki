@@ -11,7 +11,7 @@ Since last year, PySEAMS has been part of the d-SEAMS organization. However, the
 
 **Difficulty level:** Medium-Hard
 
-**Potential mentors:** Rohit Goswami, Amrita Goswami
+**Potential mentors:** Rohit Goswami, Amrita Goswami, Gagandeep Singh
 
 ## Connecting to the Python Molecular Dynamics community
 Workflows have taken over the high-performance computing landscape, for example, those executed within Jupyter (e.g. PyIron) or without (e.g. AiiDA). These tools often have sophisticated or baroque object relation management models (e.g. PostGreSQL in AiiDA). However, they all also provide an interface through Python.
